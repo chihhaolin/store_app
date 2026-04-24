@@ -34,7 +34,7 @@ bin/ci                 # Full CI pipeline (setup → lint → security → tests
 
 ## Architecture
 
-This is a fresh Rails 8.1 application with no domain logic yet. The notable structural decisions:
+Notable structural decisions:
 
 - **Solid Queue/Cache/Cable** replace Redis entirely; all backed by SQLite. Schemas live in `db/queue_schema.rb`, `db/cache_schema.rb`, `db/cable_schema.rb`. In production these use separate SQLite files (`storage/production_*.sqlite3`).
 - **Import maps** (`config/importmap.rb`) manage JS dependencies without a JS build step. Stimulus controllers live in `app/javascript/controllers/`.

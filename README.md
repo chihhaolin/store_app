@@ -1,24 +1,39 @@
-# README
+# Store App
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A Ruby on Rails 8.1 store application.
 
-Things you may want to cover:
+## Requirements
 
-* Ruby version
+- Ruby 3.4.6
+- Bundler
 
-* System dependencies
+## Setup
 
-* Configuration
+```bash
+bin/setup
+```
 
-* Database creation
+This installs dependencies, prepares the database, and starts the server.
 
-* Database initialization
+## Development
 
-* How to run the test suite
+```bash
+bin/dev           # start server
+bin/rails console # Rails console
+```
 
-* Services (job queues, cache servers, search engines, etc.)
+## Testing
 
-* Deployment instructions
+```bash
+bin/rails test                              # all tests
+bin/rails test test/models/product_test.rb # single file
+bin/ci                                      # full CI pipeline (lint + security + tests)
+```
 
-* ...
+## Deployment
+
+Deployed via [Kamal](https://kamal-deploy.org). See `config/deploy.yml` for server configuration.
+
+```bash
+bin/kamal deploy
+```
